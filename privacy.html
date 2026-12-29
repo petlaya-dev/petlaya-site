@@ -1,12 +1,37 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Petlaya — Gizlilik / Privacy</title><style>:root{color-scheme:light dark}
-body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:640px;margin:0 auto;padding:28px 20px 60px}
-h1{font-size:28px;margin:8px 0}h2{font-size:19px;margin:28px 0 6px}h3{font-size:16px;margin:18px 0 2px}
-p,ul{margin:6px 0}ul{padding-left:20px}nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}
-.date{opacity:.6;font-size:14px}section+section{border-top:1px solid #8884;margin-top:44px;padding-top:20px}</style></head><body>
-<nav><a href="./">Petlaya</a><a href="#tr">Türkçe</a><a href="#en">English</a><a href="support.html">Destek / Support</a></nav>
-<section id="tr" lang="tr">
+<title>Petlaya — Gizlilik / Privacy</title><link rel="icon" href="icon.png"><style>:root{--bg:#faf8f3;--card:#fff;--ink:#22364b;--mute:#5d6b7a;--tan:#b8956c;--line:#22364b1a;--band:#22364b;--bandink:#faf8f3;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#111a24;--card:#1a2532;--ink:#eef0f2;--mute:#a5b0bd;--line:#ffffff1c;--band:#1f2e40}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+a{color:inherit}.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:18px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none}.brand img{width:38px;height:38px;border-radius:10px}
+header nav{display:flex;align-items:center;gap:20px;font-size:15px}header nav a{text-decoration:none}
+.lang{border:1px solid var(--line);border-radius:99px;padding:4px 14px;background:var(--card)}
+html[data-l=tr] [lang=en],html[data-l=en] [lang=tr]:not(html){display:none}
+h1{font-size:clamp(34px,5.5vw,56px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:48px 0 72px}
+.hero p{font-size:20px;color:var(--mute);margin:0 0 28px;max-width:30em}
+.pill{display:inline-block;background:var(--band);color:var(--bandink);border-radius:99px;padding:12px 24px;font-weight:600;font-size:16px}
+.phone{justify-self:center;width:290px;border:10px solid #22364b;border-radius:44px;background:var(--bg);padding:26px 16px 30px;box-shadow:0 30px 60px -25px #22364b80}
+.phone h4{margin:0 0 12px;font-size:21px}.row{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:10px;font-size:15px;font-weight:600;line-height:1.35}
+.row small{display:block;font-weight:400;color:var(--mute)}.row.warn{border-left:5px solid #d98a2b}.row.ok{border-left:5px solid #4f9d6e}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:72px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.card svg{width:34px;height:34px;stroke:var(--tan);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:14px 0 6px;font-size:19px}.card p{margin:0;color:var(--mute);font-size:16px}
+.band{background:var(--band);color:var(--bandink);text-align:center;padding:56px 0}.band h2{margin:0 0 8px;font-size:28px}.band p{margin:0;opacity:.8}
+.doc{max-width:720px;padding-top:24px;padding-bottom:64px}.doc h1{font-size:40px}.doc h2{font-size:21px;margin:34px 0 8px}.doc h3{font-size:17px;margin:22px 0 4px}
+.date{color:var(--mute);font-size:14px}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}footer .wrap{display:flex;flex-wrap:wrap;gap:20px;padding-top:24px;padding-bottom:32px}
+@media(max-width:760px){.hero,.cards{grid-template-columns:1fr}.hero{padding-top:24px;gap:40px}header nav .opt{display:none}}</style><script>(function(){var d=document.documentElement;function set(l){d.dataset.l=l;d.lang=l;try{localStorage.setItem('l',l)}catch(e){}}
+var h=location.hash.slice(1),s;try{s=localStorage.getItem('l')}catch(e){}
+set(h==='tr'||h==='en'?h:s||((navigator.language||'tr').indexOf('tr')===0?'tr':'en'));
+addEventListener('click',function(e){if(e.target.closest('.lang')){e.preventDefault();set(d.dataset.l==='tr'?'en':'tr')}})})()</script></head><body>
+<header class="wrap"><a class="brand" href="./"><img src="icon.png" alt="">Petlaya</a>
+<nav><a class="opt" href="support.html"><span lang="tr">Destek</span><span lang="en">Support</span></a><a class="opt" href="privacy.html"><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></a><a class="lang" href="#"><span lang="tr">English</span><span lang="en">Türkçe</span></a></nav></header>
+<main class="wrap doc"><section lang="tr">
 <h1>Gizlilik Politikası</h1><p class="date">Petlaya · 23 Aralık 2026</p>
 <p><strong>Kayıtların telefonunda kalır.</strong> Petlaya'da hesap, reklam, takip veya kullanım analizi yoktur. Kayıtlarını bize göndermeyiz ve göremeyiz.</p>
 <h2>Uygulama neyi saklar?</h2>
@@ -27,8 +52,7 @@ p,ul{margin:6px 0}ul{padding-left:20px}nav{display:flex;gap:16px;flex-wrap:wrap;
 <h2>Haklar ve iletişim</h2>
 <p>KVKK ve GDPR gibi yasalar kapsamında, bizde bulunan bilgilerine erişme, düzeltme veya silme isteyebilirsin. Petlaya yetişkinlere yöneliktir. Bu metin değişirse tarih güncellenir.</p>
 <p class="date">Sorumlu: Ece Sarıca · <a href="mailto:destek@petlaya.app">destek@petlaya.app</a></p>
-</section>
-<section id="en" lang="en">
+</section><section lang="en">
 <h1>Privacy Policy</h1><p class="date">Petlaya · 23 December 2026</p>
 <p><strong>Your records stay on your phone.</strong> Petlaya has no accounts, ads, tracking or analytics. We do not receive or see your records.</p>
 <h2>What does the app store?</h2>
@@ -49,5 +73,6 @@ p,ul{margin:6px 0}ul{padding-left:20px}nav{display:flex;gap:16px;flex-wrap:wrap;
 <h2>Rights and contact</h2>
 <p>Under laws such as the GDPR and Türkiye's KVKK you may ask to access, correct or delete information we hold about you. Petlaya is intended for adults. If this policy changes, the date is updated.</p>
 <p class="date">Responsible: Ece Sarıca · <a href="mailto:support@petlaya.app">support@petlaya.app</a></p>
-</section>
+</section></main>
+<footer><div class="wrap"><span>© Petlaya</span><a href="support.html"><span lang="tr">Destek</span><span lang="en">Support</span></a><a href="privacy.html"><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></a></div></footer>
 </body></html>
